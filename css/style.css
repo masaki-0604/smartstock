@@ -1,0 +1,267 @@
+/* 基本設定 */
+.header {
+    background-color: #f8f8f8;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+    margin-left: 5px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+}
+
+
+
+.logo {
+    flex: 1;
+    font-size: 24px;
+    margin-right: 50px;
+    font-weight: bold;
+}
+
+.logo-underline {
+    position: absolute;
+    bottom: -2px; /* ロゴの下に線を配置 */
+    left: 50px;
+    width: 100%;
+    height: 2px;
+    /*background-color: #333; /* 線の色 */
+}
+
+img {
+    width: 70px;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: blanchedalmond;
+}
+
+.header {
+    background-color: burlywood;
+    height: 70px;
+}
+
+header h1 a {
+    color: #fff;
+    text-decoration: none;
+}
+
+
+
+main {
+    padding: 20px;
+}
+/*=====================formタグ========================*/
+
+form {
+    max-width: 1000px; /* フォームの最大幅を設定 */
+    max-height: 500px;
+    margin: 0 auto;  /* フォームを中央に配置 */
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.form-group {
+    margin-bottom: 60px; /* 各フォームグループの間にスペースを追加 */
+}
+
+label {
+    display: block; /* ラベルをブロック要素として表示 */
+    margin-bottom: 5px; /* ラベルとインプットの間にスペースを追加 */
+    font-weight: bold;
+}
+
+input[type="text"] {
+    width: 100%; /* インプットの幅を親要素に合わせる */
+    padding: 8px; /* 内側の余白を設定 */
+    border: 1px solid #ccc; /* ボーダーのスタイルを設定 */
+    border-radius: 4px; /* ボーダーの角を丸くする */
+    box-sizing: border-box; /* サイズ計算にパディングとボーダーを含める */
+}
+
+
+/*検索・登録ボタン==========================================*/
+
+
+a.btn_07 {
+	display: block;
+    text-align: center;
+	text-decoration: none;
+	width: 120px;
+	margin-top: 20px;
+    
+	padding: 1rem 4rem;
+	font-weight: bold;
+	color: #2798d9;
+	border-bottom: 2px solid #2792d9;
+	border-radius: 100vh;
+	box-shadow: 0 2px 7px rgba(0, 0, 0, .3);
+	-webkit-box-shadow: 0 2px 7px rgba(0, 0, 0, .3);
+	transition: 0.5s;
+}
+
+a.btn_07:hover {
+	color: #fff;
+	background: #20a5bd;
+	border-bottom: 2px solid #fff;
+	transform: translateY(3px);
+}
+
+a.btn_05 {
+    display: block;
+	text-align: center;
+	text-decoration: none;
+	width: 120px;
+	margin-top: 20px;
+	padding: 1rem 4rem;
+	font-weight: bold;
+	color: #d97d27;
+	border-bottom: 2px solid #d97d27;
+	border-radius: 100vh;
+	box-shadow: 0 2px 7px rgba(0, 0, 0, .3);
+	-webkit-box-shadow: 0 2px 7px rgba(0, 0, 0, .3);
+	transition: 0.5s;
+}
+
+a.btn_05:hover {
+	color: #fff;
+	background: #d97d27;
+	border-bottom: 2px solid #fff;
+	transform: translateY(3px);
+}
+
+/*==========================================================*/
+
+.inventory-list {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.inventory-list h2 {
+    margin-top: 0;
+}
+
+/*===================button.html==============================*/
+.button-container {
+
+    text-align: center;
+    margin-top: 100px;
+    
+    
+    
+}
+
+.use-button {
+
+    padding: 50px 50px;
+    font-size: 25px;
+    margin: 10px;
+    cursor: pointer;
+    color:black;
+    background-color: aqua;
+    
+
+}
+
+a {
+    text-decoration: none;
+  }
+  
+
+.add-button {
+    padding: 50px 50px;
+    font-size: 25px;
+    margin: 10px;
+    cursor: pointer;
+    color: black;
+	background-color: #eb780d;
+    
+}
+
+/*================================================================*/
+.header-btn {
+    position: absolute; /* ヘッダーの右上に配置するために絶対位置を使用 */
+    top: 0; /* ヘッダーの上部に位置させる */
+    right: 0; /* ヘッダーの右端に位置させる */
+    margin: 10px; /* ヘッダーの内側からの余白を指定（調整可能） */
+    display: flex; /* 子要素を横並びにするため */
+    align-items: center; /* 垂直方向のセンタリング */
+}
+
+.header-btn a {
+    text-decoration: none; /* リンクの下線を削除 */
+    padding: 5px 10px; /* リンク内の余白を指定（調整可能） */
+    background-color: #f0f0f0; /* リンクの背景色を設定（調整可能） */
+    border-radius: 3px; /* リンクの角を丸くする（調整可能） */
+    margin-right: 3px; /* 各リンクの右側に3pxのマージンを設定 */
+}
+
+.header-btn a:last-child {
+    margin-right: 0; /* 最後のリンクにはマージンを適用しない */
+}
+
+/*=============================================================================*/
+
+/* 在庫一覧表タイトル */
+.itiran {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0; /* マージンを適切に設定 */
+}
+
+/* テーブルのスタイル */
+table {
+    width: 100%;
+    border-collapse: collapse; /* 隣接セルの間の隙間をなくす */
+    margin: 0 auto; /* テーブルを中央に配置 */
+    background-color: #fff; /* テーブル背景色 */
+}
+
+thead {
+    background-color: #333; /* ヘッダーの背景色 */
+    color: #fff; /* ヘッダーの文字色 */
+}
+
+th, td {
+    padding: 10px; /* セルの内側の余白 */
+    border: 1px solid #ddd; /* セルの境界線 */
+    text-align: left; /* テキストを左揃え */
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9; /* 偶数行の背景色 */
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1; /* 行にマウスオーバーした時の背景色 */
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
+/*==============================================================================*/
+
+/* 在庫数が0の場合に赤く塗りつぶすスタイル */
+.no-stock {
+    background-color: #f30e21; /* 赤色に設定 */
+    color: #f30e21;
+}
+
+/* 在庫数が3個の時に青く塗りつぶすスタイル */
+.low-stock-blue {
+    color: #0000ff; /* 青色に設定 */
+}

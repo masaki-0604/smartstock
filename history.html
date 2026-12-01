@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>入出庫履歴</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo"><a href="index.html">Smart Stock</a>
+                <div class="logo-underline"></div>
+            </div>
+        </div>
+        <nav class="header-btn">
+            <a href="add.html">入庫</a>
+            <a href="use.html">出庫</a>
+            <a href="history.html">履歴</a>
+        </nav>
+    </header>
+
+    <h1>出庫履歴</h1>
+
+    <!-- 検索フォーム -->
+    <form method="GET" action="history.html">
+        <label for="customer_name">使用客先名:</label>
+        <input type="text" id="customer_name" name="customer_name">
+
+        <label for="equipment_name">使用機器名:</label>
+        <input type="text" id="equipment_name" name="equipment_name">
+
+        <button type="submit">検索</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>出庫日付</th>
+                <th>使用客先名</th>
+                <th>使用機器名</th>
+                <th>使用個数</th>
+                <th>メーカー名</th>
+                <th>型番名</th>
+                <th>入力者</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- 以下はサンプルデータです。実際にはサーバーサイドで生成する必要があります -->
+            <tr>
+                <td>2024-08-20</td>
+                <td>サンプル客先</td>
+                <td>サンプル機器</td>
+                <td>10</td>
+                <td>サンプルメーカー</td>
+                <td>モデル123</td>
+                <td>サンプル入力者</td>
+            </tr>
+            <!-- 他のレコードもここに追加します -->
+        </tbody>
+    </table>
+</body>
+</html>

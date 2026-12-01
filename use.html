@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>在庫管理システム - 出庫</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo"><a href="index.html">Smart Stock</a>
+                <div class="logo-underline"></div>
+            </div>
+        </div>
+        <nav class="header-btn">
+            <a href="add.html">入庫</a>
+            <a href="use.html">出庫</a>
+        </nav>
+    </header>
+
+    <form action="use-post.html" method="POST">
+        <label for="date">出庫日付</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="customer_name">使用客先名</label>
+        <input type="text" id="customer_name" name="customer_name" required>
+
+        <label for="manufacture_name">メーカー名</label>
+        <input type="text" id="manufacture_name" name="manufacture_name" required>
+
+        <label for="model_number">型番名</label>
+        <input type="text" id="model_number" name="model_number" required>
+
+        <label for="equipment_name">使用機器名</label>
+        <input type="text" id="equipment_name" name="equipment_name" required>
+
+        <label for="quantity">使用個数</label>
+        <input type="number" id="quantity" name="quantity" required>
+
+        <label for="entered_person">入力者</label>
+        <input type="text" id="entered_person" name="entered_person" required>
+
+        <button type="submit" class="btn_05">登録</button>
+    </form>
+</body>
+</html>
